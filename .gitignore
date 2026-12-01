@@ -14,6 +14,14 @@
 /IMPORTACAO/*.csv
 /EXPORTACAO/*.csv
 
+# Conjuntos ficticios do curso confirmados pelo autor
+!/IMPORTACAO/tbl_clientes.csv
+!/IMPORTACAO/tbl_detalhesdopedido.csv
+!/IMPORTACAO/tbl_filmes.csv
+!/IMPORTACAO/tbl_genero.csv
+!/IMPORTACAO/tbl_pedidos.csv
+!/EXPORTACAO/pedidos.csv
+
 # Credenciais e configuracoes locais
 .env
 .env.*
