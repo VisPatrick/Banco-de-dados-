@@ -1,5 +1,27 @@
-# Arquivos de banco de dados SQL Server
+# Arquivos locais do SQL Server e backups
 *.mdf
 *.ldf
 *.ndf
-*.gitignore
+*.mds
+*.bak
+*.trn
+*.bkp
+*.log
+/LOCADORA/Bkp_Cheio_Locadora1
+/LOCADORA/LOC_DIFERENCIAL_BKP
+
+# Dados de importacao e exportacao: publicar apenas exemplos revisados
+/IMPORTACAO/*.csv
+/EXPORTACAO/*.csv
+
+# Credenciais e configuracoes locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Arquivos temporarios
+*.tmp
+.vscode/
+.idea/
